@@ -1,0 +1,15 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.events.schema.json",
+    "data": [
+        {
+            "name": "Temporary System Complete",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "requires": "|Binutils Pass 2| and |GCC Pass 2| and |Temp M4| and |Temp Ncurses| and |Temp Bash| and |Temp Coreutils| and |Temp Diffutils| and |Temp File| and |Temp Findutils| and |Temp Gawk| and |Temp Grep| and |Temp Gzip| and |Temp Make| and |Temp Patch| and |Temp Sed| and |Temp Tar| and |Temp XZ Utils|"
+        },
+        {
+            "name": "Bootable System",
+            "region": "V. Making the LFS System Bootable",
+            "requires": "|Linux Kernel| and |GRUB| and |fstab| and |Sysvinit|"
+        }
+    ]
+}

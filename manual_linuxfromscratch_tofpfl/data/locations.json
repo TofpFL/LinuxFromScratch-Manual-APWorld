@@ -1,0 +1,1196 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+    "data": [
+        {
+            "name": "1.1. How to Build an LFS System",
+            "region": "I. Introduction"
+        },
+        {
+            "name": "1.2. What's new since the last release",
+            "region": "I. Introduction"
+        },
+        {
+            "name": "1.3. Changelog",
+            "region": "I. Introduction"
+        },
+        {
+            "name": "1.4. Resources",
+            "region": "I. Introduction"
+        },
+        {
+            "name": "1.5. Help",
+            "region": "I. Introduction"
+        },
+        {
+            "name": "2.1. Introduction",
+            "region": "II. Preparing for the Build"
+        },
+        {
+            "name": "2.2. Host System Requirements",
+            "region": "II. Preparing for the Build"
+        },
+        {
+            "name": "2.3. Building LFS in Stages",
+            "region": "II. Preparing for the Build"
+        },
+        {
+            "name": "2.4. Creating a New Partition",
+            "region": "II. Preparing for the Build",
+            "place_item": [
+                "Partitioned LFS Filesystem"
+            ]
+        },
+        {
+            "name": "2.5. Creating a File System on the Partition",
+            "region": "II. Preparing for the Build",
+            "requires": "|Partitioned LFS Filesystem|"
+        },
+        {
+            "name": "2.6. Setting The $LFS Variable",
+            "region": "II. Preparing for the Build",
+            "requires": "|Partitioned LFS Filesystem|"
+        },
+        {
+            "name": "2.7. Mounting the New Partition",
+            "region": "II. Preparing for the Build",
+            "requires": "|Partitioned LFS Filesystem|"
+        },
+        {
+            "name": "3.1. Introduction",
+            "region": "II. Preparing for the Build"
+        },
+        {
+            "name": "3.2. All Packages",
+            "region": "II. Preparing for the Build",
+            "place_item": [
+                "Source Packages and Patches"
+            ],
+            "requires": "|Partitioned LFS Filesystem|"
+        },
+        {
+            "name": "3.3. Needed Patches",
+            "region": "II. Preparing for the Build",
+            "requires": "|Source Packages and Patches|"
+        },
+        {
+            "name": "4.1. Introduction",
+            "region": "II. Preparing for the Build",
+            "requires": "|Source Packages and Patches|"
+        },
+        {
+            "name": "4.2. Creating a Limited Directory Layout in the LFS Filesystem",
+            "region": "II. Preparing for the Build",
+            "place_item": [
+                "LFS Directory Layout"
+            ],
+            "requires": "|Partitioned LFS Filesystem|"
+        },
+        {
+            "name": "4.3. Adding the LFS User",
+            "region": "II. Preparing for the Build",
+            "requires": "|LFS Directory Layout|"
+        },
+        {
+            "name": "4.4. Setting Up the Environment",
+            "region": "II. Preparing for the Build",
+            "place_item": [
+                "Build Environment"
+            ],
+            "requires": "|LFS Directory Layout|"
+        },
+        {
+            "name": "4.5. About SBUs",
+            "region": "II. Preparing for the Build",
+            "requires": "|Build Environment|"
+        },
+        {
+            "name": "4.6. About the Test Suites",
+            "region": "II. Preparing for the Build",
+            "requires": "|Build Environment|"
+        },
+        {
+            "name": "0.1. Introduction",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "requires": "|Build Environment|"
+        },
+        {
+            "name": "0.2. Toolchain Technical Notes",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "requires": "|Build Environment|"
+        },
+        {
+            "name": "0.3. General Compilation Instructions",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "requires": "|Build Environment|"
+        },
+        {
+            "name": "5.1. Introduction",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "requires": "|Build Environment|"
+        },
+        {
+            "name": "5.2. Binutils-2.41 - Pass 1",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Cross Binutils"
+            ],
+            "requires": "|Build Environment|"
+        },
+        {
+            "name": "5.3. GCC-13.2.0 - Pass 1",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Cross GCC Pass 1"
+            ],
+            "requires": "|Cross Binutils|"
+        },
+        {
+            "name": "5.4. Linux-6.4.12 API Headers",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Linux API Headers"
+            ],
+            "requires": "|Cross GCC Pass 1|"
+        },
+        {
+            "name": "5.5. Glibc-2.38",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Glibc (Temporary)"
+            ],
+            "requires": "|Linux API Headers|"
+        },
+        {
+            "name": "5.6. Libstdc++ from GCC-13.2.0",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Libstdc++"
+            ],
+            "requires": "|Glibc (Temporary)|"
+        },
+        {
+            "name": "6.1. Introduction",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "requires": "|Libstdc++|"
+        },
+        {
+            "name": "6.2. M4-1.4.19",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp M4"
+            ],
+            "requires": "|Libstdc++|"
+        },
+        {
+            "name": "6.3. Ncurses-6.4",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp Ncurses"
+            ],
+            "requires": "|Libstdc++|"
+        },
+        {
+            "name": "6.4. Bash-5.2.15",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp Bash"
+            ],
+            "requires": "|Libstdc++|"
+        },
+        {
+            "name": "6.5. Coreutils-9.3",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp Coreutils"
+            ],
+            "requires": "|Libstdc++|"
+        },
+        {
+            "name": "6.6. Diffutils-3.10",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp Diffutils"
+            ],
+            "requires": "|Libstdc++|"
+        },
+        {
+            "name": "6.7. File-5.45",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp File"
+            ],
+            "requires": "|Libstdc++|"
+        },
+        {
+            "name": "6.8. Findutils-4.9.0",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp Findutils"
+            ],
+            "requires": "|Libstdc++|"
+        },
+        {
+            "name": "6.9. Gawk-5.2.2",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp Gawk"
+            ],
+            "requires": "|Libstdc++|"
+        },
+        {
+            "name": "6.10. Grep-3.11",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp Grep"
+            ],
+            "requires": "|Libstdc++|"
+        },
+        {
+            "name": "6.11. Gzip-1.12",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp Gzip"
+            ],
+            "requires": "|Libstdc++|"
+        },
+        {
+            "name": "6.12. Make-4.4.1",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp Make"
+            ],
+            "requires": "|Libstdc++|"
+        },
+        {
+            "name": "6.13. Patch-2.7.6",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp Patch"
+            ],
+            "requires": "|Libstdc++|"
+        },
+        {
+            "name": "6.14. Sed-4.9",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp Sed"
+            ],
+            "requires": "|Libstdc++|"
+        },
+        {
+            "name": "6.15. Tar-1.35",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp Tar"
+            ],
+            "requires": "|Libstdc++|"
+        },
+        {
+            "name": "6.16. Xz-5.4.4",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp XZ Utils"
+            ],
+            "requires": "|Libstdc++|"
+        },
+        {
+            "name": "6.17. Binutils-2.41 - Pass 2",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Binutils Pass 2"
+            ],
+            "requires": "|Libstdc++|"
+        },
+        {
+            "name": "6.18. GCC-13.2.0 - Pass 2",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "GCC Pass 2"
+            ],
+            "requires": "|Binutils Pass 2|"
+        },
+        {
+            "name": "7.1. Introduction",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "requires": "|GCC Pass 2|"
+        },
+        {
+            "name": "7.2. Changing Ownership",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "requires": "|GCC Pass 2|"
+        },
+        {
+            "name": "7.3. Preparing Virtual Kernel File Systems",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "requires": "|GCC Pass 2|"
+        },
+        {
+            "name": "7.4. Entering the Chroot Environment",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Chroot Environment"
+            ],
+            "requires": "|Temporary System Complete|"
+        },
+        {
+            "name": "7.5. Creating Directories",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "requires": "|Chroot Environment|"
+        },
+        {
+            "name": "7.6. Creating Essential Files and Symlinks",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "requires": "|Chroot Environment|"
+        },
+        {
+            "name": "7.7. Gettext-0.22",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp Gettext"
+            ],
+            "requires": "|Chroot Environment|"
+        },
+        {
+            "name": "7.8. Bison-3.8.2",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp Bison"
+            ],
+            "requires": "|Chroot Environment|"
+        },
+        {
+            "name": "7.9. Perl-5.38.0",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp Perl"
+            ],
+            "requires": "|Chroot Environment|"
+        },
+        {
+            "name": "7.10. Python-3.11.4",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp Python"
+            ],
+            "requires": "|Chroot Environment|"
+        },
+        {
+            "name": "7.11. Texinfo-7.0.3",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp Texinfo"
+            ],
+            "requires": "|Chroot Environment|"
+        },
+        {
+            "name": "7.12. Util-linux-2.39.1",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "place_item": [
+                "Temp Util-linux"
+            ],
+            "requires": "|Chroot Environment|"
+        },
+        {
+            "name": "7.13. Cleaning up and Saving the Temporary System",
+            "region": "III. Cross Toolchain and Temporary Tools",
+            "requires": "|Chroot Environment|"
+        },
+        {
+            "name": "8.1. Introduction",
+            "region": "IV. Building the LFS System",
+            "requires": "|Chroot Environment|"
+        },
+        {
+            "name": "8.2. Package Management",
+            "region": "IV. Building the LFS System",
+            "requires": "|Chroot Environment|"
+        },
+        {
+            "name": "8.3. Man-pages-6.05.01",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Man-pages"
+            ],
+            "requires": "|Chroot Environment|"
+        },
+        {
+            "name": "8.4. Iana-Etc-20230810",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Iana-Etc"
+            ],
+            "requires": "|Chroot Environment|"
+        },
+        {
+            "name": "8.5. Glibc-2.38",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Glibc"
+            ],
+            "requires": "|Chroot Environment| and |Linux API Headers|"
+        },
+        {
+            "name": "8.6. Zlib-1.2.13",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Zlib"
+            ],
+            "requires": "|Chroot Environment| and |Glibc|"
+        },
+        {
+            "name": "8.7. Bzip2-1.0.8",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Bzip2"
+            ],
+            "requires": "|Chroot Environment| and |Glibc|"
+        },
+        {
+            "name": "8.8. Xz-5.4.4",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "XZ Utils"
+            ],
+            "requires": "|Chroot Environment| and |Glibc|"
+        },
+        {
+            "name": "8.9. Zstd-1.5.5",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Zstd"
+            ],
+            "requires": "|Chroot Environment| and |Glibc| and |XZ Utils| and |Zlib|"
+        },
+        {
+            "name": "8.10. File-5.45",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "File"
+            ],
+            "requires": "|Chroot Environment| and |Bzip2| and |Glibc| and |XZ Utils| and |Zlib|"
+        },
+        {
+            "name": "8.11. Readline-8.2",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Readline"
+            ],
+            "requires": "|Chroot Environment| and |Glibc|"
+        },
+        {
+            "name": "8.12. M4-1.4.19",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "M4"
+            ],
+            "requires": "|Chroot Environment| and |Glibc|"
+        },
+        {
+            "name": "8.13. Bc-6.6.0",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Bc"
+            ],
+            "requires": "|Chroot Environment| and |Glibc| and |Readline|"
+        },
+        {
+            "name": "8.14. Flex-2.6.4",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Flex"
+            ],
+            "requires": "|Chroot Environment| and |Glibc| and |M4|"
+        },
+        {
+            "name": "8.15. Tcl-8.6.13",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Tcl"
+            ],
+            "requires": "|Chroot Environment| and |Glibc|"
+        },
+        {
+            "name": "8.16. Expect-5.45.4",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Expect"
+            ],
+            "requires": "|Chroot Environment| and |Glibc| and |Tcl|"
+        },
+        {
+            "name": "8.17. DejaGNU-1.6.3",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "DejaGNU"
+            ],
+            "requires": "|Chroot Environment| and |Expect|"
+        },
+        {
+            "name": "8.18. Binutils-2.41",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Binutils"
+            ],
+            "requires": "|Chroot Environment| and |File| and |Flex| and |Glibc| and |Zlib|"
+        },
+        {
+            "name": "8.19. GMP-6.3.0",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "GMP"
+            ],
+            "requires": "|Chroot Environment| and |Binutils| and |Glibc| and |M4|"
+        },
+        {
+            "name": "8.20. MPFR-4.2.0",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "MPFR"
+            ],
+            "requires": "|Chroot Environment| and |Binutils| and |Glibc| and |GMP|"
+        },
+        {
+            "name": "8.21. MPC-1.3.1",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "MPC"
+            ],
+            "requires": "|Chroot Environment| and |Binutils| and |Glibc| and |GMP| and |MPFR|"
+        },
+        {
+            "name": "8.22. Attr-2.5.1",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Attr"
+            ],
+            "requires": "|Chroot Environment| and |Binutils| and |Glibc| and |M4|"
+        },
+        {
+            "name": "8.23. Acl-2.3.1",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "ACL"
+            ],
+            "requires": "|Chroot Environment| and |Attr| and |Binutils| and |M4|"
+        },
+        {
+            "name": "8.24. Libcap-2.69",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Libcap"
+            ],
+            "requires": "|Chroot Environment| and |Attr| and |Binutils| and |Glibc|"
+        },
+        {
+            "name": "8.25. Libxcrypt-4.4.36",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Libxcrypt"
+            ],
+            "requires": "|Chroot Environment| and |Binutils| and |Glibc|"
+        },
+        {
+            "name": "8.26. Shadow-4.13",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Shadow"
+            ],
+            "requires": "|Chroot Environment| and |ACL| and |Attr| and |Binutils| and |Glibc| and |Libcap| and |Libxcrypt|"
+        },
+        {
+            "name": "8.27. GCC-13.2.0",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "GCC"
+            ],
+            "requires": "|Chroot Environment| and |Binutils| and |Glibc| and |GMP| and |Libxcrypt| and |M4| and |MPC| and |MPFR| and |Zstd|"
+        },
+        {
+            "name": "8.28. Pkgconf-2.0.1",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Pkgconf"
+            ],
+            "requires": "|Chroot Environment| and |Binutils| and |GCC| and |Glibc|"
+        },
+        {
+            "name": "8.29. Ncurses-6.4",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Ncurses"
+            ],
+            "requires": "|Chroot Environment| and |Binutils| and |GCC| and |Glibc|"
+        },
+        {
+            "name": "8.30. Sed-4.9",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Sed"
+            ],
+            "requires": "|Chroot Environment| and |Binutils| and |GCC| and |Glibc|"
+        },
+        {
+            "name": "8.31. Psmisc-23.6",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Psmisc"
+            ],
+            "requires": "|Chroot Environment| and |Binutils| and |GCC| and |Glibc| and |Ncurses| and |Sed|"
+        },
+        {
+            "name": "8.32. Gettext-0.22",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Gettext"
+            ],
+            "requires": "|Chroot Environment| and |Binutils| and |GCC| and |Glibc| and |Ncurses| and |Sed|"
+        },
+        {
+            "name": "8.33. Bison-3.8.2",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Bison"
+            ],
+            "requires": "|Chroot Environment| and |Binutils| and |GCC| and |Gettext| and |Glibc| and |M4| and |Sed|"
+        },
+        {
+            "name": "8.34. Grep-3.11",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Grep"
+            ],
+            "requires": "|Chroot Environment| and |Binutils| and |GCC| and |Gettext| and |Glibc| and |Sed|"
+        },
+        {
+            "name": "8.35. Bash-5.2.15",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Bash"
+            ],
+            "requires": "|Chroot Environment| and |Binutils| and |Bison| and |GCC| and |Glibc| and |Grep| and |Ncurses| and |Readline| and |Sed|"
+        },
+        {
+            "name": "8.36. Libtool-2.4.7",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Libtool"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |GCC| and |Glibc| and |Grep| and |Sed|"
+        },
+        {
+            "name": "8.37. GDBM-1.23",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "GDBM"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |GCC| and |Grep| and |Sed|"
+        },
+        {
+            "name": "8.38. Gperf-3.1",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Gperf"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |GCC| and |Glibc|"
+        },
+        {
+            "name": "8.39. Expat-2.5.0",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Expat"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |GCC| and |Glibc| and |Grep| and |Sed|"
+        },
+        {
+            "name": "8.40. Inetutils-2.4",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Inetutils"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |GCC| and |Glibc| and |Grep| and |Ncurses| and |Sed| and |Zlib|"
+        },
+        {
+            "name": "8.41. Less-643",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Less"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |GCC| and |Glibc| and |Grep| and |Ncurses| and |Sed|"
+        },
+        {
+            "name": "8.42. Perl-5.38.0",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Perl"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |GCC| and |GDBM| and |Glibc| and |Grep| and |Libxcrypt| and |Sed| and |Zlib|"
+        },
+        {
+            "name": "8.43. XML::Parser-2.46",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "XML Parser"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Expat| and |GCC| and |Glibc| and |Perl|"
+        },
+        {
+            "name": "8.44. Intltool-0.51.0",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Intltool"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Glibc| and |Perl| and |Sed| and |XML Parser|"
+        },
+        {
+            "name": "8.45. Autoconf-2.71",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Autoconf"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Grep| and |M4| and |Perl| and |Sed|"
+        },
+        {
+            "name": "8.46. Automake-1.16.5",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Automake"
+            ],
+            "requires": "|Chroot Environment| and |Autoconf| and |Bash| and |Gettext| and |Grep| and |M4| and |Perl| and |Sed|"
+        },
+        {
+            "name": "8.47. OpenSSL-3.1.2",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "OpenSSL"
+            ],
+            "requires": "|Chroot Environment| and |Binutils| and |GCC| and |Perl|"
+        },
+        {
+            "name": "8.48. Kmod-30",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Kmod"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Bison| and |Flex| and |GCC| and |Gettext| and |Glibc| and |OpenSSL| and |Pkgconf| and |Sed| and |XZ Utils| and |Zlib|"
+        },
+        {
+            "name": "8.49. Libelf from Elfutils-0.189",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Libelf"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Bzip2| and |GCC| and |Glibc| and |XZ Utils| and |Zlib| and |Zstd|"
+        },
+        {
+            "name": "8.50. Libffi-3.4.4",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Libffi"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |GCC| and |Glibc| and |Sed|"
+        },
+        {
+            "name": "8.51. Python-3.11.4",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Python"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Expat| and |GCC| and |GDBM| and |Gettext| and |Glibc| and |Grep| and |Libffi| and |Libxcrypt| and |Ncurses| and |OpenSSL| and |Pkgconf| and |Sed|"
+        },
+        {
+            "name": "8.52. Flit-Core-3.9.0",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Flit-Core"
+            ],
+            "requires": "|Chroot Environment| and |Python|"
+        },
+        {
+            "name": "8.53. Wheel-0.41.1",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Wheel"
+            ],
+            "requires": "|Chroot Environment| and |Python| and |Flit-Core|"
+        },
+        {
+            "name": "8.54. Ninja-1.11.1",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Ninja"
+            ],
+            "requires": "|Chroot Environment| and |Binutils| and |GCC| and |Python|"
+        },
+        {
+            "name": "8.55. Meson-1.2.1",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Meson"
+            ],
+            "requires": "|Chroot Environment| and |Ninja| and |Python|"
+        },
+        {
+            "name": "8.56. Coreutils-9.3",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Coreutils"
+            ],
+            "requires": "|Chroot Environment| and |Autoconf| and |Automake| and |Bash| and |Binutils| and |GCC| and |Gettext| and |Glibc| and |GMP| and |Grep| and |Libcap| and |OpenSSL| and |Perl| and |Sed|"
+        },
+        {
+            "name": "8.57. Check-0.15.2",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Check"
+            ],
+            "requires": "|Chroot Environment| and |GCC| and |Grep| and |Sed|"
+        },
+        {
+            "name": "8.58. Diffutils-3.10",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Diffutils"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Coreutils| and |GCC| and |Gettext| and |Glibc| and |Grep| and |Sed|"
+        },
+        {
+            "name": "8.59. Gawk-5.2.2",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Gawk"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Coreutils| and |GCC| and |Gettext| and |Glibc| and |GMP| and |Grep| and |MPFR| and |Readline| and |Sed|"
+        },
+        {
+            "name": "8.60. Findutils-4.9.0",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Findutils"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Coreutils| and |GCC| and |Gettext| and |Glibc| and |Grep| and |Sed|"
+        },
+        {
+            "name": "8.61. Groff-1.23.0",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Groff"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Bison| and |Coreutils| and |Gawk| and |GCC| and |Glibc| and |Grep| and |Sed|"
+        },
+        {
+            "name": "8.62. GRUB-2.06",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "GRUB-2.06"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Bison| and |Coreutils| and |Diffutils| and |GCC| and |Gettext| and |Glibc| and |Grep| and |Ncurses| and |Sed| and |XZ Utils|"
+        },
+        {
+            "name": "8.63. Gzip-1.12",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Gzip"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Coreutils| and |GCC| and |Glibc| and |Grep| and |Sed|"
+        },
+        {
+            "name": "8.64. IPRoute2-6.4.0",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "IPRoute2"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Bison| and |Coreutils| and |Flex| and |GCC| and |Glibc| and |Libcap| and |Libelf| and |Linux API Headers| and |Pkgconf| and |Zlib|"
+        },
+        {
+            "name": "8.65. Kbd-2.6.1",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Kbd"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Bison| and |Check| and |Coreutils| and |Flex| and |GCC| and |Gettext| and |Glibc| and |Gzip| and |Sed|"
+        },
+        {
+            "name": "8.66. Libpipeline-1.5.7",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Libpipeline"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Coreutils| and |Diffutils| and |Gawk| and |GCC| and |Glibc| and |Grep| and |Sed|"
+        },
+        {
+            "name": "8.67. Make-4.4.1",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Make"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Coreutils| and |GCC| and |Gettext| and |Glibc| and |Grep| and |Sed|"
+        },
+        {
+            "name": "8.68. Patch-2.7.6",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Patch"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Coreutils| and |GCC| and |Glibc| and |Grep| and |Make| and |Sed|"
+        },
+        {
+            "name": "8.69. Tar-1.35",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Tar"
+            ],
+            "requires": "|Chroot Environment| and |ACL| and |Attr| and |Bash| and |Binutils| and |Bison| and |Coreutils| and |GCC| and |Gettext| and |Glibc| and |Grep| and |Inetutils| and |Make| and |Sed|"
+        },
+        {
+            "name": "8.70. Texinfo-7.0.3",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Texinfo"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Coreutils| and |GCC| and |Gettext| and |Glibc| and |Grep| and |Make| and |Ncurses| and |Patch| and |Sed|"
+        },
+        {
+            "name": "8.71. Vim-9.0.1677",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Vim"
+            ],
+            "requires": "|Chroot Environment| and |ACL| and |Attr| and |Bash| and |Binutils| and |Coreutils| and |Diffutils| and |GCC| and |Glibc| and |Grep| and |Make| and |Ncurses| and |Sed|"
+        },
+        {
+            "name": "8.72. MarkupSafe-2.1.3",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "MarkupSafe"
+            ],
+            "requires": "|Chroot Environment|"
+        },
+        {
+            "name": "8.73. Jinja2-3.1.2",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Jinja2"
+            ],
+            "requires": "|Chroot Environment|"
+        },
+        {
+            "name": "8.74. Udev from Systemd-254",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Udev"
+            ],
+            "requires": "|Chroot Environment| and |ACL| and |Bash| and |Binutils| and |Coreutils| and |Diffutils| and |Gawk| and |GCC| and |Glibc| and |Gperf| and |Grep| and |Jinja2| and |Libcap| and |Libxcrypt| and |Meson| and |OpenSSL| and |Pkgconf| and |Sed| and |Zstd|"
+        },
+        {
+            "name": "8.75. Man-DB-2.11.2",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Man-DB"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Bzip2| and |Coreutils| and |Flex| and |GCC| and |GDBM| and |Gettext| and |Glibc| and |Grep| and |Groff| and |Gzip| and |Less| and |Libpipeline| and |Make| and |Pkgconf| and |Sed| and |XZ Utils|"
+        },
+        {
+            "name": "8.76. Procps-ng-4.0.3",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Procps"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Coreutils| and |GCC| and |Glibc| and |Make| and |Ncurses| and |Pkgconf|"
+        },
+        {
+            "name": "8.77. Util-linux-2.39.1",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Util-linux"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Coreutils| and |Diffutils| and |File| and |Findutils| and |Gawk| and |GCC| and |Gettext| and |Glibc| and |Grep| and |Make| and |Ncurses| and |Pkgconf| and |Sed| and |Udev| and |Zlib|"
+        },
+        {
+            "name": "8.78. E2fsprogs-1.47.0",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "E2fsprogs"
+            ],
+            "requires": "|Chroot Environment| and |Bash| and |Binutils| and |Coreutils| and |Diffutils| and |Gawk| and |GCC| and |Glibc| and |Grep| and |Gzip| and |Make| and |Pkgconf| and |Sed| and |Texinfo| and |Util-linux|"
+        },
+        {
+            "name": "8.79. Sysklogd-1.5.1",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Sysklogd"
+            ],
+            "requires": "|Chroot Environment| and |Binutils| and |Coreutils| and |GCC| and |Glibc| and |Make| and |Patch|"
+        },
+        {
+            "name": "8.80. Sysvinit-3.07",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Sysvinit"
+            ],
+            "requires": "|Chroot Environment| and |Binutils| and |Coreutils| and |GCC| and |Glibc| and |Make| and |Sed|"
+        },
+        {
+            "name": "8.81. About Debugging Symbols",
+            "region": "IV. Building the LFS System",
+            "requires": "|Chroot Environment|"
+        },
+        {
+            "name": "8.82. Stripping",
+            "region": "IV. Building the LFS System",
+            "requires": "|Chroot Environment|"
+        },
+        {
+            "name": "8.83. Cleaning Up",
+            "region": "IV. Building the LFS System",
+            "requires": "|Chroot Environment|"
+        },
+        {
+            "name": "9.1. Introduction",
+            "region": "IV. Building the LFS System"
+        },
+        {
+            "name": "9.2. LFS-Bootscript-20230728",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "LFS-Bootscript"
+            ]
+        },
+        {
+            "name": "9.3. Overview of Device and Module Handling",
+            "region": "IV. Building the LFS System"
+        },
+        {
+            "name": "9.4. Managing Devices",
+            "region": "IV. Building the LFS System"
+        },
+        {
+            "name": "9.5. General Network Configuration",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Network Configuration"
+            ]
+        },
+        {
+            "name": "9.6. System V Bootscript Usage and Configuration",
+            "region": "IV. Building the LFS System"
+        },
+        {
+            "name": "9.7. The Bash Shell Startup Files",
+            "region": "IV. Building the LFS System",
+            "place_item": [
+                "Bash Startup Files"
+            ]
+        },
+        {
+            "name": "9.8. Creating the /etc/inputrc File",
+            "region": "IV. Building the LFS System"
+        },
+        {
+            "name": "9.9. Creating the /etc/shells File",
+            "region": "IV. Building the LFS System"
+        },
+        {
+            "name": "10.1. Introduction",
+            "region": "V. Making the LFS System Bootable"
+        },
+        {
+            "name": "10.2. Creating the /etc/fstab File",
+            "region": "V. Making the LFS System Bootable",
+            "place_item": [
+                "fstab"
+            ]
+        },
+        {
+            "name": "10.3. Linux-6.4.12",
+            "region": "V. Making the LFS System Bootable",
+            "place_item": [
+                "Linux Kernel"
+            ],
+            "requires": "|Bash| and |Bc| and |Binutils| and |Coreutils| and |Diffutils| and |Findutils| and |GCC| and |Glibc| and |Grep| and |Gzip| and |Kmod| and |Libelf| and |Make| and |Ncurses| and |OpenSSL| and |Perl| and |Sed|"
+        },
+        {
+            "name": "10.4. Using GRUB to Set Up the Boot Process",
+            "region": "V. Making the LFS System Bootable",
+            "place_item": [
+                "GRUB"
+            ],
+            "requires": "|Linux Kernel| and |GRUB-2.06|"
+        },
+        {
+            "name": "11.1. The End",
+            "region": "V. Making the LFS System Bootable"
+        },
+        {
+            "name": "11.2. Get Counted",
+            "region": "V. Making the LFS System Bootable",
+            "place_item": [
+                "Get Counted Certificate"
+            ]
+        },
+        {
+            "name": "11.3. Rebooting the System",
+            "region": "V. Making the LFS System Bootable",
+            "requires": "|Linux Kernel| and |GRUB| and |fstab| and |Sysvinit|",
+            "victory": true
+        },
+        {
+            "name": "11.4. Additional Resources",
+            "region": "V. Making the LFS System Bootable"
+        },
+        {
+            "name": "11.5. Getting Started After LFS",
+            "region": "V. Making the LFS System Bootable"
+        },
+        {
+            "name": "BLFS.1. Introduction to Beyond LFS",
+            "region": "VI. Beyond LFS",
+            "requires": "|Linux Kernel|"
+        },
+        {
+            "name": "BLFS.2. Xorg Server",
+            "region": "VI. Beyond LFS",
+            "place_item": [
+                "Xorg Server"
+            ],
+            "requires": "|Linux Kernel|"
+        },
+        {
+            "name": "BLFS.3. Wayland",
+            "region": "VI. Beyond LFS",
+            "place_item": [
+                "Wayland"
+            ],
+            "requires": "|Linux Kernel|"
+        },
+        {
+            "name": "BLFS.4. GTK 3",
+            "region": "VI. Beyond LFS",
+            "place_item": [
+                "GTK 3"
+            ],
+            "requires": "(|Xorg Server| or |Wayland|)"
+        },
+        {
+            "name": "BLFS.5. Desktop Environment",
+            "region": "VI. Beyond LFS",
+            "place_item": [
+                "Desktop Environment"
+            ],
+            "requires": "(|Xorg Server| or |Wayland|)"
+        },
+        {
+            "name": "BLFS.6. Web Browser",
+            "region": "VI. Beyond LFS",
+            "place_item": [
+                "Web Browser"
+            ],
+            "requires": "|Desktop Environment|"
+        },
+        {
+            "name": "BLFS.7. A Daily Driver",
+            "region": "VI. Beyond LFS",
+            "requires": "(|Xorg Server| or |Wayland|) and |Desktop Environment| and |Web Browser|",
+            "victory": true
+        }
+    ]
+}

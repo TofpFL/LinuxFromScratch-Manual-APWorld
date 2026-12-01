@@ -1,0 +1,35 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.meta.schema.json",
+    "docs": {
+        "apworld_description": [
+            "Linux From Scratch: the book is the game.",
+            "Every location is a section of the LFS 12.0 book. Check off a section",
+            "in the Manual client when you have actually done it, and receive the",
+            "artifact you just built -- the cross toolchain, glibc, bash, the",
+            "kernel, the bootloader. Chapter 8 package checks carry real LFS",
+            "dependency requirements, so you cannot sequence-break the build.",
+            "Two victory conditions: a bootable LFS system, or a full BLFS",
+            "daily-driver desktop.",
+            "Honest warnings: compiling GCC takes a while, and so does this seed."
+        ],
+        "web": {
+            "theme": "grass",
+            "tutorials": [
+                {
+                    "name": "Complete Player Setup Guide",
+                    "description": "Archipelago + Manual Client install AND the LFS build environment, end to end.",
+                    "language": "English",
+                    "file_name": "lfs_setup_en.md",
+                    "link": "lfs-setup/en"
+                },
+                {
+                    "name": "Multiworld Setup Guide",
+                    "description": "How to install, join, and troubleshoot this Manual world.",
+                    "language": "English",
+                    "file_name": "setup_en.md",
+                    "link": "setup/en"
+                }
+            ]
+        }
+    }
+}

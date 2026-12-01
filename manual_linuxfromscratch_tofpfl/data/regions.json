@@ -1,0 +1,35 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
+    "I. Introduction": {
+        "starting": true,
+        "connects_to": [
+            "II. Preparing for the Build"
+        ]
+    },
+    "II. Preparing for the Build": {
+        "connects_to": [
+            "III. Cross Toolchain and Temporary Tools"
+        ]
+    },
+    "III. Cross Toolchain and Temporary Tools": {
+        "connects_to": [
+            "IV. Building the LFS System"
+        ],
+        "requires": "|Build Environment|"
+    },
+    "IV. Building the LFS System": {
+        "connects_to": [
+            "V. Making the LFS System Bootable"
+        ],
+        "requires": "|Chroot Environment|"
+    },
+    "V. Making the LFS System Bootable": {
+        "connects_to": [
+            "VI. Beyond LFS"
+        ],
+        "requires": "|Udev| and |Sysvinit|"
+    },
+    "VI. Beyond LFS": {
+        "requires": "|Bootable System|"
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.categories.schema.json",
+    "Preparation": {
+        "sort-key": "00"
+    },
+    "Cross Toolchain": {
+        "sort-key": "10"
+    },
+    "Temporary System": {
+        "sort-key": "20"
+    },
+    "System Software": {
+        "sort-key": "30"
+    },
+    "System Configuration": {
+        "sort-key": "40"
+    },
+    "Boot": {
+        "sort-key": "50"
+    },
+    "Beyond LFS": {
+        "sort-key": "60"
+    },
+    "Friction": {
+        "sort-key": "99"
+    }
+}

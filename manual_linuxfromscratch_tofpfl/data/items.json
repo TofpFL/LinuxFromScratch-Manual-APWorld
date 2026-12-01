@@ -1,0 +1,914 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
+    "data": [
+        {
+            "name": "Partitioned LFS Filesystem",
+            "category": [
+                "Preparation"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Source Packages and Patches",
+            "category": [
+                "Preparation"
+            ],
+            "progression": true
+        },
+        {
+            "name": "LFS Directory Layout",
+            "category": [
+                "Preparation"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Build Environment",
+            "category": [
+                "Preparation"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Cross Binutils",
+            "category": [
+                "Cross Toolchain"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Cross GCC Pass 1",
+            "category": [
+                "Cross Toolchain"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Linux API Headers",
+            "category": [
+                "Cross Toolchain"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Glibc (Temporary)",
+            "category": [
+                "Cross Toolchain"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Libstdc++",
+            "category": [
+                "Cross Toolchain"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Binutils Pass 2",
+            "category": [
+                "Cross Toolchain"
+            ],
+            "progression": true
+        },
+        {
+            "name": "GCC Pass 2",
+            "category": [
+                "Cross Toolchain"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Temp M4",
+            "category": [
+                "Temporary System"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Temp Ncurses",
+            "category": [
+                "Temporary System"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Temp Bash",
+            "category": [
+                "Temporary System"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Temp Coreutils",
+            "category": [
+                "Temporary System"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Temp Diffutils",
+            "category": [
+                "Temporary System"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Temp File",
+            "category": [
+                "Temporary System"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Temp Findutils",
+            "category": [
+                "Temporary System"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Temp Gawk",
+            "category": [
+                "Temporary System"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Temp Grep",
+            "category": [
+                "Temporary System"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Temp Gzip",
+            "category": [
+                "Temporary System"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Temp Make",
+            "category": [
+                "Temporary System"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Temp Patch",
+            "category": [
+                "Temporary System"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Temp Sed",
+            "category": [
+                "Temporary System"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Temp Tar",
+            "category": [
+                "Temporary System"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Temp XZ Utils",
+            "category": [
+                "Temporary System"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Temp Gettext",
+            "category": [
+                "Temporary System"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Temp Bison",
+            "category": [
+                "Temporary System"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Temp Perl",
+            "category": [
+                "Temporary System"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Temp Python",
+            "category": [
+                "Temporary System"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Temp Texinfo",
+            "category": [
+                "Temporary System"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Temp Util-linux",
+            "category": [
+                "Temporary System"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Chroot Environment",
+            "category": [
+                "Temporary System"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Man-pages",
+            "category": [
+                "System Software"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Iana-Etc",
+            "category": [
+                "System Software"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Glibc",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Zlib",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Bzip2",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "XZ Utils",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Zstd",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "File",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Readline",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "M4",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Bc",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Flex",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Tcl",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Expect",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "DejaGNU",
+            "category": [
+                "System Software"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Binutils",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "GMP",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "MPFR",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "MPC",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Attr",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "ACL",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Libcap",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Libxcrypt",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Shadow",
+            "category": [
+                "System Software"
+            ],
+            "useful": true
+        },
+        {
+            "name": "GCC",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Pkgconf",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Ncurses",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Sed",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Psmisc",
+            "category": [
+                "System Software"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Gettext",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Bison",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Grep",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Bash",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Libtool",
+            "category": [
+                "System Software"
+            ],
+            "useful": true
+        },
+        {
+            "name": "GDBM",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Gperf",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Expat",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Inetutils",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Less",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Perl",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "XML Parser",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Intltool",
+            "category": [
+                "System Software"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Autoconf",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Automake",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "OpenSSL",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Kmod",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Libelf",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Libffi",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Python",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Flit-Core",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Wheel",
+            "category": [
+                "System Software"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Ninja",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Meson",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Coreutils",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Check",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Diffutils",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Gawk",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Findutils",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Groff",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "GRUB-2.06",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Gzip",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "IPRoute2",
+            "category": [
+                "System Software"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Kbd",
+            "category": [
+                "System Software"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Libpipeline",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Make",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Patch",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Tar",
+            "category": [
+                "System Software"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Texinfo",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Vim",
+            "category": [
+                "System Software"
+            ],
+            "useful": true
+        },
+        {
+            "name": "MarkupSafe",
+            "category": [
+                "System Software"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Jinja2",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Udev",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Man-DB",
+            "category": [
+                "System Software"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Procps",
+            "category": [
+                "System Software"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Util-linux",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "E2fsprogs",
+            "category": [
+                "System Software"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Sysklogd",
+            "category": [
+                "System Software"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Sysvinit",
+            "category": [
+                "System Software"
+            ],
+            "progression": true
+        },
+        {
+            "name": "LFS-Bootscript",
+            "category": [
+                "System Configuration"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Network Configuration",
+            "category": [
+                "System Configuration"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Bash Startup Files",
+            "category": [
+                "System Configuration"
+            ],
+            "useful": true
+        },
+        {
+            "name": "fstab",
+            "category": [
+                "Boot"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Linux Kernel",
+            "category": [
+                "Boot"
+            ],
+            "progression": true
+        },
+        {
+            "name": "GRUB",
+            "category": [
+                "Boot"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Get Counted Certificate",
+            "category": [
+                "Boot"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Xorg Server",
+            "category": [
+                "Beyond LFS"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Wayland",
+            "category": [
+                "Beyond LFS"
+            ],
+            "progression": true
+        },
+        {
+            "name": "GTK 3",
+            "category": [
+                "Beyond LFS"
+            ],
+            "useful": true
+        },
+        {
+            "name": "Desktop Environment",
+            "category": [
+                "Beyond LFS"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Web Browser",
+            "category": [
+                "Beyond LFS"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Coffee",
+            "category": [
+                "Friction"
+            ],
+            "filler": true,
+            "count": 12
+        },
+        {
+            "name": "Kernel Panics",
+            "category": [
+                "Friction"
+            ],
+            "filler": true,
+            "count": 6
+        },
+        {
+            "name": "Sudo Slip-ups",
+            "category": [
+                "Friction"
+            ],
+            "filler": true,
+            "count": 8
+        },
+        {
+            "name": "Segmentation Faults",
+            "category": [
+                "Friction"
+            ],
+            "filler": true,
+            "count": 10
+        },
+        {
+            "name": "Missing Dependencies",
+            "category": [
+                "Friction"
+            ],
+            "filler": true,
+            "count": 15
+        },
+        {
+            "name": "Page Faults During Compile",
+            "category": [
+                "Friction"
+            ],
+            "filler": true,
+            "count": 5
+        }
+    ]
+}
